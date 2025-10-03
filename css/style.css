@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.form-pai {
+    width: 50vw;
+}
+
+.main-form {
+    display: flex;
+    flex-direction: column;
+    padding: 170px;
+}
+
+.main-form input {
+    margin-block: 6px;
+    border-radius: 5px;
+    padding: 10px;
+    padding-right: 300px;
+    border-color: #b1b1b1;
+}
+
+.main-form label {
+    font-weight: bold;
+}
+
+.cont-img {
+    background-color: #0D2C3B;
+    width: 50vw;
+    height: 100dvh;
+    padding-top: 60px;
+
+}
+
+.cont-img img {
+    margin-left: 6.5%;
+    padding-top: 50px;
+    width: 80%;
+    height: auto;
+
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-block: 10px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.checkbox p {
+    font-weight: bold;
+}
+
+.button {
+    /*BASE DO BOTAO*/
+    border-radius: 5px;
+    padding: 12px;
+    padding-right: 425px;
+    border: none;
+    /*DECORAÇÃO BOTAO*/
+    background-color: #00AAFF;
+    cursor: pointer;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.txt-forgot {
+    color: #0000FF;
+}
+
+.inscrever {
+    margin-block: 15px;
+    justify-content: center;
+    margin-left: 100px;
+}
+
